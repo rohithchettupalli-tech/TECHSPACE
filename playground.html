@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Techspace Interactive Coding Playground — write HTML, CSS, JavaScript, and Python safely in-browser with live preview and local project saving.">
+    <title>Coding Playground — Techspace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .pg-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 14px 18px;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            margin-bottom: 16px;
+        }
+        .pg-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            align-items: stretch;
+        }
+        @media (max-width: 960px) {
+            .pg-grid { grid-template-columns: 1fr; }
+        }
+        .pg-pane {
+            background: var(--bg-elevated);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            min-height: 500px;
+        }
+        .pg-tabs {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 10px 14px;
+            background: var(--bg-subtle);
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+        }
+        .pg-editor {
+            flex: 1;
+            width: 100%;
+            border: none;
+            resize: none;
+            padding: 16px;
+            background: var(--code-bg);
+            color: var(--code-text);
+            font-family: var(--font-mono);
+            font-size: 0.88rem;
+            line-height: 1.6;
+            outline: none;
+            min-height: 360px;
+        }
+        .pg-preview {
+            flex: 1;
+            width: 100%;
+            border: none;
+            background: #ffffff;
+            min-height: 320px;
+        }
+        .pg-console {
+            border-top: 1px solid var(--border);
+            background: var(--code-bg);
+            color: var(--code-text);
+            padding: 12px 14px;
+            font-family: var(--font-mono);
+            font-size: 0.82rem;
+            min-height: 120px;
+            max-height: 180px;
+            overflow-y: auto;
+            white-space: pre-wrap;
+        }
+    </style>
+    <script src="data/catalog.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/playground.js" defer></script>
+</head>
+<body>
+    <a href="#mainContent" class="skip-link">Skip to main content</a>
+    <header id="siteHeader" class="site-header"></header>
+
+    <main id="mainContent" class="section" style="padding-top: 28px;">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="sep">/</span>
+                <span aria-current="page">Coding Playground</span>
+            </nav>
+
+            <div class="section-header" style="margin-bottom: 18px;">
+                <div>
+                    <span class="section-eyebrow">Sandboxed Studio</span>
+                    <h1 class="section-title">Interactive Coding Playground</h1>
+                    <p class="section-subtitle">Write HTML/CSS/JavaScript with live preview, run JavaScript in an isolated Web Worker, or execute Python 3 safely via WebAssembly (Pyodide).</p>
+                </div>
+            </div>
+
+            <div class="pg-toolbar">
+                <div class="flex-gap" role="tablist" aria-label="Playground Runtime Mode">
+                    <button type="button" class="pill-btn active" id="modeWebBtn">HTML / CSS / JS Studio</button>
+                    <button type="button" class="pill-btn" id="modeJsBtn">JavaScript Sandbox</button>
+                    <button type="button" class="pill-btn" id="modePyBtn">Python 3 (Pyodide)</button>
+                </div>
+                <div class="flex-gap">
+                    <select id="templateSelect" class="select" aria-label="Starter template" style="padding:7px 12px; font-size:0.86rem;">
+                        <option value="starter">Template: Techspace Card</option>
+                        <option value="portfolio">Template: Mini Portfolio</option>
+                        <option value="kanban">Template: Task Counter</option>
+                    </select>
+                    <button type="button" id="runCodeBtn" class="btn btn-primary btn-sm">&#9654; Run</button>
+                    <button type="button" id="copyCodeBtn" class="btn btn-secondary btn-sm">Copy</button>
+                    <button type="button" id="resetCodeBtn" class="btn btn-ghost btn-sm">Reset</button>
+                    <button type="button" id="saveProjBtn" class="btn btn-secondary btn-sm">Save Project</button>
+                    <button type="button" id="downloadHtmlBtn" class="btn btn-ghost btn-sm">Download .html</button>
+                </div>
+            </div>
+
+            <div class="pg-grid">
+                <!-- Left: Editors -->
+                <div class="pg-pane">
+                    <div class="pg-tabs" id="editorTabsBar">
+                        <div class="flex-gap" id="webTabButtons">
+                            <button type="button" class="pill-btn active" data-lang-tab="html">HTML</button>
+                            <button type="button" class="pill-btn" data-lang-tab="css">CSS</button>
+                            <button type="button" class="pill-btn" data-lang-tab="js">JavaScript</button>
+                        </div>
+                        <span id="singleLangLabel" class="badge badge-primary" style="display:none;">Python 3</span>
+                        <label class="flex-gap" style="font-size:0.82rem; color:var(--text-muted); cursor:pointer;">
+                            <input type="checkbox" id="autoRunToggle" checked> Auto-preview
+                        </label>
+                    </div>
+                    <textarea id="codeEditor" class="pg-editor" spellcheck="false" aria-label="Code editor"></textarea>
+                </div>
+
+                <!-- Right: Live Preview + Console -->
+                <div class="pg-pane">
+                    <div class="pg-tabs">
+                        <strong id="outputPaneTitle" style="font-size:0.9rem;">Live Preview &amp; Console</strong>
+                        <button type="button" id="clearConsoleBtn" class="btn btn-ghost btn-sm" style="padding:4px 10px;">Clear Console</button>
+                    </div>
+                    <iframe id="previewFrame" class="pg-preview" sandbox="allow-scripts" title="Live HTML CSS JS Preview"></iframe>
+                    <div id="consoleOutput" class="pg-console" aria-live="polite">Console output ready.</div>
+                </div>
+            </div>
+
+            <!-- Saved Local Projects -->
+            <section class="mt-3">
+                <div class="flex-between mb-2">
+                    <h2 style="font-size:1.25rem; font-weight:800;">Saved Playground Projects</h2>
+                    <span class="text-muted" style="font-size:0.85rem;">Stored locally in your browser</span>
+                </div>
+                <div id="savedProjectsList" class="grid-3"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer id="siteFooter" class="site-footer"></footer>
+</body>
+</html>

@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub — Welcome & Dashboard</title>
+    <link rel="stylesheet" href="file.css">
+    <script src="file.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="logo">&lt;/&gt; Techspace</div>
+        <ul class="nav-links">
+            <li><a href="#about" onclick="showAbout()">about</a></li>
+            <li><a href="#courses" onclick="showCourses()">courses</a></li>
+            <li><a href="#roadmaps" onclick="showRoadmaps()">roadmaps</a></li>
+            <li><a href="#contact" onclick="showContact()">contact us</a></li>
+        </ul>
+    </nav>
+
+    <!-- 1. WELCOME SECTION -->
+    <section id="welcome" class="welcome-section">
+        <div class="welcome-card">
+            <div class="brand-badge"><span>&starf;</span>
+                <h1>Welcome to Techspace</h1>
+            </div>
+            <h1 class="welcome-title">Learn. Build. <span>Shape your future</span></h1>
+            <p class="welcome-description">
+                "Step into a world where your ideas take shape. Discover structured pathways, hands-on projects, and all the tools you need to build your future as an engineer."
+            </p>
+            <div id="loginPrompt" class="login-prompt">
+                <button type="button" onclick="showLoginForm()" class="btn btn-primary btn-large">Login &rarr;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. DASHBOARD SECTION (Initially Hidden) -->
+    <section id="dashboard" class="dashboard-section" style="display: none;">
+        <div class="section-title">
+            <h2>Everything You Need To Succeed</h2>
+            <p>Master programming with structured lessons and project-based learning.</p>
+        </div>
+
+        <div class="dashboard-banner">
+            <div class="banner-text">
+                <span class="badge-blue">Developer Portal</span>
+                <h2>Better Code. Bigger Dreams.</h2>
+                <p>Start learning today with interactive guides and step-by-step developer paths.</p>
+                <button type="button" onclick="showCourses()" class="btn btn-primary">Start Learning Now</button>
+            </div>
+            <div class="banner-graphic">
+                <div class="code-box">
+                    <code>&lt;code&gt; // Build your future &lt;/code&gt;</code>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ALL PROGRAMMING LANGUAGES COURSES SECTION (Initially Hidden) -->
+    <section id="courses" class="courses-section">
+        <div class="section-title">
+            <h2>All Industry Programming Languages</h2>
+            <p>Explore the most in-demand software programming languages and frameworks in the industry.</p>
+        </div>
+
+        <div class="cards-grid">
+            <!-- Python -->
+            <div class="card">
+                <div class="card-icon">Py</div>
+                <h3>Python</h3>
+                <p>Learn programming for automation, web development, data science, and AI.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <a href="./python-course-explore (1) (1).html" class="explore-btn">Explore &rarr;</a>
+                </div>
+            </div>
+
+            <!-- JavaScript -->
+            <div class="card">
+                <div class="card-icon">JS</div>
+                <h3>JavaScript</h3>
+                <p>Create interactive websites and modern web applications.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <a href="./javascript-course-explorer-v2 (1).html" class="explore-btn">Explore &rarr;</a>
+                </div>
+            </div>
+
+            <!-- TypeScript -->
+            <div class="card">
+                <div class="card-icon">TS</div>
+                <h3>TypeScript</h3>
+                <p>Build reliable JavaScript applications with static types.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <a href="URL_HERE" class="explore-btn">Explore &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Java -->
+            <div class="card">
+                <div class="card-icon">Ja</div>
+                <h3>Java</h3>
+                <p>Develop object-oriented, enterprise, backend, and Android applications.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <a href="URL_HERE" class="explore-btn">Explore &rarr;</a>
+                </div>
+            </div>
+
+            <!-- C Programming -->
+            <div class="card">
+                <div class="card-icon">C</div>
+                <h3>C Programming</h3>
+                <p>Learn programming fundamentals, memory management, and systems concepts.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <a href="URL_HERE" class="explore-btn">Explore &rarr;</a>
+                </div>
+            </div>
+
+            <!-- C++ -->
+            <div class="card">
+                <div class="card-icon">C++</div>
+                <h3>C++</h3>
+                <p>Build high-performance software, games, and competitive programming solutions.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <a href="URL_HERE" class="explore-btn">Explore &rarr;</a>
+                </div>
+            </div>
+
+            <!-- C# -->
+            <div class="card">
+                <div class="card-icon">C#</div>
+                <h3>C#</h3>
+                <p>Create desktop apps, web services, enterprise software, and games.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <a href="URL_HERE" class="explore-btn">Explore &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Go -->
+            <div class="card">
+                <div class="card-icon">Go</div>
+                <h3>Go</h3>
+                <p>Build efficient backend services and distributed applications.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <a href="URL_HERE" class="explore-btn">Explore &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Rust -->
+            <div class="card">
+                <div class="card-icon">Rs</div>
+                <h3>Rust</h3>
+                <p>Write fast, memory-safe systems software.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <a href="URL_HERE" class="explore-btn">Explore &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Kotlin -->
+            <div class="card">
+                <div class="card-icon">Kt</div>
+                <h3>Kotlin</h3>
+                <p>Develop modern Android and multiplatform applications.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <a href="URL_HERE" class="explore-btn">Explore &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Swift -->
+            <div class="card">
+                <div class="card-icon">Sw</div>
+                <h3>Swift</h3>
+                <p>Create apps for iOS and Apple's other platforms.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <a href="URL_HERE" class="explore-btn">Explore &rarr;</a>
+                </div>
+            </div>
+
+            <!-- PHP -->
+            <div class="card">
+                <div class="card-icon">PHP</div>
+                <h3>PHP</h3>
+                <p>Build dynamic websites and server-side applications.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <a href="URL_HERE" class="explore-btn">Explore &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Ruby -->
+            <div class="card">
+                <div class="card-icon">Rb</div>
+                <h3>Ruby</h3>
+                <p>Create readable applications and web services.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Ruby')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Dart -->
+            <div class="card">
+                <div class="card-icon">Da</div>
+                <h3>Dart</h3>
+                <p>Build cross-platform apps, commonly with Flutter.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Dart')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- R Programming -->
+            <div class="card">
+                <div class="card-icon">R</div>
+                <h3>R Programming</h3>
+                <p>Analyze data and create statistical visualizations.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Programming & Statistics</span>
+                    <a href="URL_HERE" class="explore-btn">Explore &rarr;</a>
+                </div>
+            </div>
+
+            <!-- HTML -->
+            <div class="card">
+                <div class="card-icon">H5</div>
+                <h3>HTML</h3>
+                <p>Structure pages with headings, links, images, forms, and semantic elements.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Web Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('HTML')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- CSS -->
+            <div class="card">
+                <div class="card-icon">C3</div>
+                <h3>CSS</h3>
+                <p>Style websites with responsive layouts, colors, and animations.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Web Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('CSS')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- React.js -->
+            <div class="card">
+                <div class="card-icon">⚛</div>
+                <h3>React.js</h3>
+                <p>Build reusable components and interactive user interfaces.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Frontend Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('React')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Next.js -->
+            <div class="card">
+                <div class="card-icon">N</div>
+                <h3>Next.js</h3>
+                <p>Build React applications with routing and server rendering.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Frontend Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Next.js')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Angular -->
+            <div class="card">
+                <div class="card-icon">A</div>
+                <h3>Angular</h3>
+                <p>Develop structured, feature-rich web applications.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Frontend Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Angular')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Vue.js -->
+            <div class="card">
+                <div class="card-icon">V</div>
+                <h3>Vue.js</h3>
+                <p>Create interactive interfaces with a flexible component framework.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Frontend Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Vue')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Node.js -->
+            <div class="card">
+                <div class="card-icon">N</div>
+                <h3>Node.js</h3>
+                <p>Run JavaScript on servers and build APIs and network services.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Backend Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Node.js')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Express.js -->
+            <div class="card">
+                <div class="card-icon">Ex</div>
+                <h3>Express.js</h3>
+                <p>Create backend routes, REST APIs, and web servers.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Backend Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Express')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Django -->
+            <div class="card">
+                <div class="card-icon">Dj</div>
+                <h3>Django</h3>
+                <p>Build secure, database-driven web applications with Python.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Python Web Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Django')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Flask -->
+            <div class="card">
+                <div class="card-icon">Fl</div>
+                <h3>Flask</h3>
+                <p>Create lightweight Python web apps and APIs.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Python Web Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Flask')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- FastAPI -->
+            <div class="card">
+                <div class="card-icon">Fa</div>
+                <h3>FastAPI</h3>
+                <p>Build modern Python APIs with type hints and automatic documentation.</p>
+                <div class="card-footer">
+                    <span class="card-tag">API Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('FastAPI')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Tailwind CSS -->
+            <div class="card">
+                <div class="card-icon">Tw</div>
+                <h3>Tailwind CSS</h3>
+                <p>Style responsive interfaces using utility classes.</p>
+                <div class="card-footer">
+                    <span class="card-tag">CSS Framework</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Tailwind')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Bootstrap -->
+            <div class="card">
+                <div class="card-icon">Bs</div>
+                <h3>Bootstrap</h3>
+                <p>Create responsive websites with a grid and ready-made UI components.</p>
+                <div class="card-footer">
+                    <span class="card-tag">CSS Framework</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Bootstrap')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- NumPy -->
+            <div class="card">
+                <div class="card-icon">Np</div>
+                <h3>NumPy</h3>
+                <p>Perform numerical calculations with multidimensional arrays.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Data Science</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('NumPy')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Pandas -->
+            <div class="card">
+                <div class="card-icon">Pd</div>
+                <h3>Pandas</h3>
+                <p>Clean, transform, and analyze structured datasets.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Data Analysis</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Pandas')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Matplotlib -->
+            <div class="card">
+                <div class="card-icon">Mp</div>
+                <h3>Matplotlib</h3>
+                <p>Create charts, plots, and graphs in Python.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Data Visualization</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Matplotlib')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Seaborn -->
+            <div class="card">
+                <div class="card-icon">Sb</div>
+                <h3>Seaborn</h3>
+                <p>Create statistical charts to discover patterns in data.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Data Visualization</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Seaborn')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- SciPy -->
+            <div class="card">
+                <div class="card-icon">Sp</div>
+                <h3>SciPy</h3>
+                <p>Solve scientific problems using optimization and numerical tools.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Scientific Computing</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('SciPy')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Plotly -->
+            <div class="card">
+                <div class="card-icon">Pl</div>
+                <h3>Plotly</h3>
+                <p>Create interactive charts and data dashboards.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Data Visualization</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Plotly')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Jupyter -->
+            <div class="card">
+                <div class="card-icon">Ju</div>
+                <h3>Jupyter</h3>
+                <p>Explore data in interactive notebooks that combine code and notes.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Data Science Tools</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Jupyter')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Artificial Intelligence -->
+            <div class="card">
+                <div class="card-icon">AI</div>
+                <h3>Artificial Intelligence</h3>
+                <p>Explore computer systems that perform reasoning and problem-solving tasks.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Artificial Intelligence</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('AI')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Machine Learning -->
+            <div class="card">
+                <div class="card-icon">ML</div>
+                <h3>Machine Learning</h3>
+                <p>Train models to learn patterns and make predictions from data.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Machine Learning</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Machine Learning')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Deep Learning -->
+            <div class="card">
+                <div class="card-icon">DL</div>
+                <h3>Deep Learning</h3>
+                <p>Use multilayer neural networks for complex tasks.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Deep Learning</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Deep Learning')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Generative AI -->
+            <div class="card">
+                <div class="card-icon">Gen</div>
+                <h3>Generative AI</h3>
+                <p>Explore models that generate text, images, audio, and code.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Generative AI</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Generative AI')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- TensorFlow -->
+            <div class="card">
+                <div class="card-icon">TF</div>
+                <h3>TensorFlow</h3>
+                <p>Build, train, and deploy machine-learning models.</p>
+                <div class="card-footer">
+                    <span class="card-tag">AI Framework</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('TensorFlow')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- PyTorch -->
+            <div class="card">
+                <div class="card-icon">PT</div>
+                <h3>PyTorch</h3>
+                <p>Experiment with and develop deep-learning models.</p>
+                <div class="card-footer">
+                    <span class="card-tag">AI Framework</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('PyTorch')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Scikit-learn -->
+            <div class="card">
+                <div class="card-icon">Sk</div>
+                <h3>Scikit-learn</h3>
+                <p>Apply classification, regression, clustering, and model evaluation.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Machine Learning</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Scikit-learn')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Neural Networks -->
+            <div class="card">
+                <div class="card-icon">NN</div>
+                <h3>Neural Networks</h3>
+                <p>Understand artificial neurons and learned data representations.</p>
+                <div class="card-footer">
+                    <span class="card-tag">AI Fundamentals</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Neural Networks')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Natural Language Processing -->
+            <div class="card">
+                <div class="card-icon">NLP</div>
+                <h3>Natural Language Processing</h3>
+                <p>Build systems that analyze and generate human language.</p>
+                <div class="card-footer">
+                    <span class="card-tag">AI & Language</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('NLP')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Computer Vision -->
+            <div class="card">
+                <div class="card-icon">CV</div>
+                <h3>Computer Vision</h3>
+                <p>Develop systems that analyze images and videos.</p>
+                <div class="card-footer">
+                    <span class="card-tag">AI & Vision</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Computer Vision')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Flutter -->
+            <div class="card">
+                <div class="card-icon">Flt</div>
+                <h3>Flutter</h3>
+                <p>Build cross-platform mobile applications from a shared codebase.</p>
+                <div class="card-footer">
+                    <span class="card-tag">App Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Flutter')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- React Native -->
+            <div class="card">
+                <div class="card-icon">RN</div>
+                <h3>React Native</h3>
+                <p>Create Android and iOS applications with React and JavaScript.</p>
+                <div class="card-footer">
+                    <span class="card-tag">App Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('React Native')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- SQL -->
+            <div class="card">
+                <div class="card-icon">SQL</div>
+                <h3>SQL</h3>
+                <p>Query and manage data in relational databases.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Database</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('SQL')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- MongoDB -->
+            <div class="card">
+                <div class="card-icon">Mg</div>
+                <h3>MongoDB</h3>
+                <p>Store and query flexible document-based data.</p>
+                <div class="card-footer">
+                    <span class="card-tag">NoSQL Database</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('MongoDB')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- PostgreSQL -->
+            <div class="card">
+                <div class="card-icon">Pg</div>
+                <h3>PostgreSQL</h3>
+                <p>Use a powerful relational database with advanced query features.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Database</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('PostgreSQL')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Bash Scripting -->
+            <div class="card">
+                <div class="card-icon">SH</div>
+                <h3>Bash Scripting</h3>
+                <p>Automate Linux tasks and process system logs.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Linux & Cybersecurity</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Bash')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- PowerShell -->
+            <div class="card">
+                <div class="card-icon">PS</div>
+                <h3>PowerShell</h3>
+                <p>Automate Windows administration and support investigations.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Windows & Cybersecurity</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('PowerShell')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Assembly Language -->
+            <div class="card">
+                <div class="card-icon">ASM</div>
+                <h3>Assembly Language</h3>
+                <p>Understand machine instructions and processor architecture.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Systems Programming</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Assembly')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Perl -->
+            <div class="card">
+                <div class="card-icon">Pl</div>
+                <h3>Perl</h3>
+                <p>Process text, automate tasks, and analyze logs.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Scripting</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Perl')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Lua -->
+            <div class="card">
+                <div class="card-icon">Lu</div>
+                <h3>Lua</h3>
+                <p>Use lightweight scripting for games and embedded applications.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Scripting</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Lua')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Solidity -->
+            <div class="card">
+                <div class="card-icon">Sol</div>
+                <h3>Solidity</h3>
+                <p>Write smart contracts for blockchain applications.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Blockchain Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Solidity')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Objective-C -->
+            <div class="card">
+                <div class="card-icon">OC</div>
+                <h3>Objective-C</h3>
+                <p>Understand Apple application development and legacy iOS code.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Mobile Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Objective-C')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- YARA Rules -->
+            <div class="card">
+                <div class="card-icon">YR</div>
+                <h3>YARA Rules</h3>
+                <p>Create pattern-matching rules to identify suspicious files.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Malware Detection</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('YARA')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Sigma Rules -->
+            <div class="card">
+                <div class="card-icon">SG</div>
+                <h3>Sigma Rules</h3>
+                <p>Write portable rules to detect suspicious events in logs.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Threat Detection</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Sigma')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Kusto Query Language -->
+            <div class="card">
+                <div class="card-icon">KQL</div>
+                <h3>Kusto Query Language</h3>
+                <p>Query security telemetry in platforms that support KQL.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Security Analytics</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('KQL')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Regular Expressions -->
+            <div class="card">
+                <div class="card-icon">.*</div>
+                <h3>Regular Expressions</h3>
+                <p>Match text patterns and search logs efficiently.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Text & Security</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Regex')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Embedded C -->
+            <div class="card">
+                <div class="card-icon">EC</div>
+                <h3>Embedded C</h3>
+                <p>Program microcontrollers, sensors, and resource-constrained devices.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Embedded Systems</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Embedded C')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- MicroPython -->
+            <div class="card">
+                <div class="card-icon">MP</div>
+                <h3>MicroPython</h3>
+                <p>Use Python on supported microcontrollers and IoT devices.</p>
+                <div class="card-footer">
+                    <span class="card-tag">IoT Development</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('MicroPython')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- MATLAB -->
+            <div class="card">
+                <div class="card-icon">MAT</div>
+                <h3>MATLAB</h3>
+                <p>Perform numerical calculations, signal processing, and simulations.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Engineering</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('MATLAB')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Verilog -->
+            <div class="card">
+                <div class="card-icon">V</div>
+                <h3>Verilog</h3>
+                <p>Describe and simulate digital circuits for FPGA design.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Digital Electronics</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Verilog')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- VHDL -->
+            <div class="card">
+                <div class="card-icon">VHDL</div>
+                <h3>VHDL</h3>
+                <p>Model and verify digital hardware and controllers.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Hardware Design</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('VHDL')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- SystemVerilog -->
+            <div class="card">
+                <div class="card-icon">SV</div>
+                <h3>SystemVerilog</h3>
+                <p>Describe hardware and verify complex electronic designs.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Hardware Verification</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('SystemVerilog')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Ladder Logic -->
+            <div class="card">
+                <div class="card-icon">PLC</div>
+                <h3>Ladder Logic</h3>
+                <p>Program industrial controllers for machines and motors.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Industrial Automation</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Ladder Logic')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Structured Text -->
+            <div class="card">
+                <div class="card-icon">ST</div>
+                <h3>Structured Text</h3>
+                <p>Write control programs for programmable logic controllers.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Industrial Automation</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Structured Text')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- LabVIEW G -->
+            <div class="card">
+                <div class="card-icon">LV</div>
+                <h3>LabVIEW G</h3>
+                <p>Create graphical programs for testing and data acquisition.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Instrumentation</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('LabVIEW')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- MQTT -->
+            <div class="card">
+                <div class="card-icon">MQ</div>
+                <h3>MQTT</h3>
+                <p>Exchange lightweight messages between connected devices.</p>
+                <div class="card-footer">
+                    <span class="card-tag">IoT Communication</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('MQTT')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Fortran -->
+            <div class="card">
+                <div class="card-icon">F</div>
+                <h3>Fortran</h3>
+                <p>Perform numerical modeling and engineering simulations.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Scientific Computing</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Fortran')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Julia -->
+            <div class="card">
+                <div class="card-icon">J</div>
+                <h3>Julia</h3>
+                <p>Develop mathematical models and numerical applications.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Scientific Computing</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Julia')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Scala -->
+            <div class="card">
+                <div class="card-icon">Sc</div>
+                <h3>Scala</h3>
+                <p>Build distributed data-processing and JVM applications.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Data Engineering</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Scala')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Elixir -->
+            <div class="card">
+                <div class="card-icon">El</div>
+                <h3>Elixir</h3>
+                <p>Create concurrent, fault-tolerant applications.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Distributed Systems</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Elixir')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- Tcl -->
+            <div class="card">
+                <div class="card-icon">Tcl</div>
+                <h3>Tcl</h3>
+                <p>Automate workflows in electronic design and verification tools.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Electronics Automation</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('Tcl')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- JSON -->
+            <div class="card">
+                <div class="card-icon">JSON</div>
+                <h3>JSON</h3>
+                <p>Represent structured data for APIs and applications.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Data Interchange</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('JSON')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- XML -->
+            <div class="card">
+                <div class="card-icon">XML</div>
+                <h3>XML</h3>
+                <p>Represent structured data and configuration information.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Data Interchange</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('XML')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- YAML -->
+            <div class="card">
+                <div class="card-icon">YML</div>
+                <h3>YAML</h3>
+                <p>Write readable configuration files for deployment and automation.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Cloud & DevOps</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('YAML')">Explore →</button>
+                </div>
+            </div>
+
+            <!-- HCL -->
+            <div class="card">
+                <div class="card-icon">HCL</div>
+                <h3>HCL</h3>
+                <p>Define cloud infrastructure configurations and automation.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Infrastructure as Code</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('HCL')">Explore →</button>
+                </div>
+            </div>
+            <!-- GraphQL -->
+            <div class="card">
+                <div class="card-icon">GQL</div>
+                <h3>GraphQL</h3>
+                <p>Design APIs that let clients request the data they need.</p>
+                <div class="card-footer">
+                    <span class="card-tag">API Technologies</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('GraphQL')">Explore →</button>
+                </div>
+            </div>
+            <!-- Tcl -->
+            <div class="card">
+                <div class="card-icon">Tcl</div>
+                <h3>Tool Command LanguageL</h3>
+                <p>Often used for text processing and log file analysis.</p>
+                <div class="card-footer">
+                    <span class="card-tag">Scripting</span>
+                    <button type="button" class="explore-btn" onclick="exploreTech('GraphQL')">Explore →</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- 4. ROADMAPS SECTION (Initially Hidden) -->
+    <section id="roadmaps" class="roadmaps-section" style="display: none;">
+        <div class="section-title">
+            <h2>Structured Roadmaps</h2>
+            <p>Follow proven step-by-step tracks curated for modern engineering roles.</p>
+        </div>
+
+        <div class="roadmap-details">
+            <h3>Custom Career Path</h3>
+            <p>Choose your target role &rarr; Follow step-by-step modules &rarr; Build portfolio projects</p>
+            <a href="#" class="btn btn-secondary">Explore Paths</a>
+        </div>
+    </section>
+
+    <!-- 5. ABOUT SECTION -->
+    <section id="about" class="about-section" style="display: none;">
+        <div class="section-title">
+            <h2>About Techspace</h2>
+            <p>Empowering engineers through hands-on learning and interactive roadmaps.</p>
+        </div>
+        <div class="about-card">
+            <p>
+                Techspace is a developer portal designed to take you from core fundamentals to advanced development. Our mission is to simplify structured pathways, provide real-world project context, and help you shape your future as an engineer.
+            </p>
+        </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="contact-section" style="display: none;">
+        <div class="section-title">
+            <h2>Contact Us</h2>
+            <p>Have questions or need help? Connect with the Techspace team.</p>
+        </div>
+        <div class="about-card">
+            <p><strong>Email:</strong> Techspace@gmail.com</p>
+            <p><strong>Location:</strong> Guntur, Andhrapradesh</p>
+            <p><strong>contact:</strong>7993747939</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2026 Techspace. Engineered with precision for developer growth.</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore 90 programming languages, frameworks, databases, AI, cloud, DevOps, cybersecurity, and embedded technologies on Techspace.">
+    <title>Technology Explorer — Techspace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="data/catalog.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/technologies.js" defer></script>
+</head>
+<body>
+    <a href="#mainContent" class="skip-link">Skip to main content</a>
+    <header id="siteHeader" class="site-header"></header>
+
+    <main id="mainContent" class="section" style="padding-top: 36px;">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="sep">/</span>
+                <span aria-current="page">Technologies</span>
+            </nav>
+
+            <div class="section-header" style="margin-bottom: 24px;">
+                <div>
+                    <span class="section-eyebrow">Technology Explorer</span>
+                    <h1 class="section-title">Explore All Technologies &amp; Courses</h1>
+                    <p class="section-subtitle">Search by name, filter across 15 engineering categories or difficulty levels, sort alphabetically, and open any dedicated course.</p>
+                </div>
+                <a href="roadmaps.html" class="btn btn-secondary">Need guidance? View Roadmaps &rarr;</a>
+            </div>
+
+            <div class="toolbar">
+                <div class="search-input-wrap">
+                    <span class="search-input-icon" aria-hidden="true">&#128269;</span>
+                    <input type="search" id="techSearch" class="input" placeholder="Search technology by name, topic, or keyword (e.g., Python, React, Docker)..." aria-label="Search technologies">
+                </div>
+                <select id="difficultyFilter" class="select" aria-label="Filter by difficulty">
+                    <option value="all">All Levels</option>
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+                <select id="sortSelect" class="select" aria-label="Sort technologies">
+                    <option value="default">Sort: Recommended</option>
+                    <option value="az">Sort: A &rarr; Z</option>
+                    <option value="za">Sort: Z &rarr; A</option>
+                    <option value="difficulty">Sort: Difficulty</option>
+                </select>
+                <button type="button" id="resetFiltersBtn" class="btn btn-ghost btn-sm">Reset Filters</button>
+            </div>
+
+            <div id="categoryPills" class="filter-pills" role="group" aria-label="Filter by category"></div>
+
+            <div class="flex-between mb-2">
+                <p id="resultsCount" class="text-muted" style="font-size:0.9rem; font-weight:600;"></p>
+                <label class="flex-gap" style="font-size:0.86rem; color:var(--text-secondary); cursor:pointer;">
+                    <input type="checkbox" id="savedOnlyToggle"> Show Saved Only
+                </label>
+            </div>
+
+            <div id="techGrid" class="grid-4"></div>
+
+            <div id="noTechResults" class="empty-state mt-3" style="display:none;">
+                <h3>No matching technologies found</h3>
+                <p class="mt-1">Try clearing your search query or switching to "All Categories".</p>
+                <button type="button" id="emptyResetBtn" class="btn btn-primary btn-sm mt-2">Show All Technologies</button>
+            </div>
+        </div>
+    </main>
+
+    <footer id="siteFooter" class="site-footer"></footer>
+</body>
+</html>

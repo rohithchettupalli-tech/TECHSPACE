@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Techspace AI Learning Assistant — concept explanations, line-by-line code walkthroughs, error diagnosis, quizzes, and hint-first tutoring.">
+    <title>AI Learning Assistant — Techspace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="data/catalog.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/ai-assistant.js" defer></script>
+</head>
+<body>
+    <a href="#mainContent" class="skip-link">Skip to main content</a>
+    <header id="siteHeader" class="site-header"></header>
+
+    <main id="mainContent" class="section" style="padding-top: 36px;">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="sep">/</span>
+                <span aria-current="page">AI Learning Assistant</span>
+            </nav>
+
+            <div class="section-header" style="margin-bottom: 24px;">
+                <div>
+                    <span class="section-eyebrow">Hint-First Socratic Tutor</span>
+                    <h1 class="section-title">Techspace AI Learning Assistant</h1>
+                    <p class="section-subtitle">Get concept breakdowns, line-by-line code explanations, error debugging help, practice prompts, and interactive quizzes—designed to guide you with hints first.</p>
+                </div>
+            </div>
+
+            <div class="grid-2" style="align-items:start;">
+                <!-- Left: Controls & Input -->
+                <div class="card">
+                    <div class="flex-between">
+                        <h2 class="card-title">Ask Your Study Question</h2>
+                        <span id="backendStatusBadge" class="badge badge-neutral">Checking Mode...</span>
+                    </div>
+
+                    <label>
+                        <span style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:6px;">Tutor Mode</span>
+                        <select id="aiMode" class="select" style="width:100%;">
+                            <option value="hint">Hint-First Socratic Coach (Guides without spoiling)</option>
+                            <option value="concept">Explain Programming Concept Simply</option>
+                            <option value="lineByLine">Explain Code Line by Line</option>
+                            <option value="error">Understand &amp; Fix an Error Message</option>
+                            <option value="practice">Generate Practice Questions</option>
+                            <option value="quiz">Generate Multiple-Choice Quiz</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        <span style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:6px;">Topic / Language</span>
+                        <input type="text" id="aiTopic" class="input" style="width:100%;" placeholder="e.g., Python decorators, JavaScript async/await, SQL JOINs" value="Python">
+                    </label>
+
+                    <label>
+                        <span style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:6px;">Question, Code Snippet, or Error Traceback</span>
+                        <textarea id="aiPrompt" class="textarea" rows="7" style="width:100%; font-family:var(--font-mono); font-size:0.85rem;" placeholder="Paste code, an error traceback, or ask a question..."></textarea>
+                    </label>
+
+                    <div class="flex-between">
+                        <label class="flex-gap" style="font-size:0.84rem; color:var(--text-secondary); cursor:pointer;">
+                            <input type="checkbox" id="hintOnlyCheck" checked> Give hints before full solution
+                        </label>
+                        <button type="button" id="askAiBtn" class="btn btn-primary">Ask Assistant &rarr;</button>
+                    </div>
+
+                    <details style="margin-top:8px; border:1px solid var(--border); border-radius:10px; padding:12px 14px; background:var(--bg-subtle);">
+                        <summary style="cursor:pointer; font-weight:700; font-size:0.86rem;">Backend API Configuration (Zero Frontend API Keys)</summary>
+                        <p class="text-muted mt-1" style="font-size:0.82rem;">
+                            For security, Techspace never stores AI API keys in frontend JavaScript. Start the included Node backend in <code>server/</code> (default <code>http://localhost:3001/api/ai</code>) or deploy it to Render/Vercel and set the URL below. Without a live backend, Techspace uses its built-in Offline Curriculum Study Helper.
+                        </p>
+                        <div class="flex-gap mt-2">
+                            <input type="url" id="backendUrlInput" class="input" style="flex:1; font-size:0.84rem;" value="http://localhost:3001/api/ai" aria-label="Backend AI endpoint URL">
+                            <button type="button" id="testBackendBtn" class="btn btn-secondary btn-sm">Test Connection</button>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- Right: Tutor Output -->
+                <div class="card" style="min-height: 460px;">
+                    <div class="flex-between" style="border-bottom:1px solid var(--border); padding-bottom:12px;">
+                        <h2 class="card-title">Assistant Response</h2>
+                        <button type="button" id="copyAiRespBtn" class="btn btn-ghost btn-sm">Copy</button>
+                    </div>
+                    <div id="aiResponseArea" style="flex:1; white-space:pre-wrap; line-height:1.7; color:var(--text-secondary); font-size:0.94rem;">Choose a tutor mode, enter a concept, code snippet, or error message, and click "Ask Assistant" to begin.</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="siteFooter" class="site-footer"></footer>
+</body>
+</html>

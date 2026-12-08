@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Techspace Student Dashboard — track real course completion, completed lessons, streaks, saved courses, recent lessons, and earned badges.">
+    <title>Student Dashboard — Techspace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="data/catalog.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/dashboard.js" defer></script>
+</head>
+<body>
+    <a href="#mainContent" class="skip-link">Skip to main content</a>
+    <header id="siteHeader" class="site-header"></header>
+
+    <main id="mainContent" class="section" style="padding-top: 36px;">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="sep">/</span>
+                <span aria-current="page">Student Dashboard</span>
+            </nav>
+
+            <div class="section-header" style="margin-bottom: 24px;">
+                <div>
+                    <span class="section-eyebrow">Real Saved Data</span>
+                    <h1 class="section-title">Student Learning Dashboard</h1>
+                    <p class="section-subtitle">All statistics, streaks, completed lessons, and badges below reflect your real recorded activity saved locally in your browser.</p>
+                </div>
+                <div class="flex-gap">
+                    <button type="button" id="exportDataBtn" class="btn btn-secondary btn-sm">Export Progress JSON</button>
+                    <button type="button" id="resetDataBtn" class="btn btn-ghost btn-sm" style="color:var(--danger);">Reset Progress</button>
+                </div>
+            </div>
+
+            <div id="dashboardRoot"></div>
+        </div>
+    </main>
+
+    <footer id="siteFooter" class="site-footer"></footer>
+</body>
+</html>
